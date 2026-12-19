@@ -8,6 +8,14 @@ I built the question bank, exam generation and AI-assisted grading workflows. Te
 
 Phan Bản Nhật Nam handled application architecture, accounts, attendance and deployment. We developed ATEX together for NT208.
 
-## Documentation
+## Run locally
 
-[Walk through the administrator, teacher and student workflows](USAGE.md). This repository contains documentation only. The application source remains in the team's private repository.
+Use Node.js, PostgreSQL and Python for the optional scanning service. Follow the [English setup guide](USAGE.md) or [Vietnamese guide](USAGE_VI.md) for environment variables, migrations and startup commands.
+
+- `frontend/` contains the React and TypeScript interface.
+- `backend/` contains the Express API, Prisma schema and Python OMR service.
+- `template/` holds the question import spreadsheet and printable documents.
+
+## Credits
+
+Nguyễn Minh Triết and Phan Bản Nhật Nam developed this project together. This copy preserves the original development history.
